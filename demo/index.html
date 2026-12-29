@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第 127–128 镜 · 三年？三行！！</title>
+<link rel="stylesheet" href="style.css">
+<main>
+<header><a href="../README.md">三年？三行！！</a><span>手书 MV　/　合成拆解</span><b>06　/　08</b></header>
+<section class="lead"><h1>一根线，<br>一场粒子雨。</h1>
+<div><p>看笔尖如何接住材质图最后一个输出点。切换镜头，逐层关掉文字和人物，再拖动分界线，对照调色与辉光。</p>
+<nav id="tabs"><button data-id="080">127　节点织网</button><button data-id="183">128　粒子肆狂</button></nav></div></section>
+<div class="layout">
+<section>
+<div id="stage"><div id="plates"></div><img id="final" alt="调色与辉光处理后的原镜头"><span id="line"></span><span class="label">分层</span><span class="label right">成片</span></div>
+<div class="controls"><button id="raw">只看分层</button><input id="mix" aria-label="成片占比" type="range" min="0" max="100" value="26"><button id="full">只看成片</button></div>
+<div class="caption"><code id="stamp"></code><span id="desc"></span></div>
+</section>
+<aside><div class="bar"><strong>合成图层</strong><button id="reset">全部开启 ↺</button></div><div id="layers"></div><small>上方为前景。点「单看」隔离一层，点「还原」返回之前的组合。</small></aside>
+</div>
+<section class="story"><div class="bar"><h2>全曲分镜</h2><b id="position"></b></div>
+<div id="track" aria-hidden="true"></div>
+<input id="shot" type="range" min="1" max="186" value="128" aria-label="浏览 186 个分镜">
+<div class="bar"><button id="prev" aria-label="上一镜">←</button><output id="detail"></output><button id="next" aria-label="下一镜">→</button></div>
+<small>时间轴按镜号等距排列。拖动查阅场景与角色编号，上方两镜可直接进入分层。</small></section>
+<footer><a href="../src/Niagara_V2/flight.js">火花轨迹 ↗</a><a href="../src/Niagara_V2/ink-bloom.js">图层绘制 ↗</a><a href="../docs/shots.md">八处特效 ↗</a></footer>
+</main>
+<script src="shots.js"></script><script src="app.js"></script>
+</html>
